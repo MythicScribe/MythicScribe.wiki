@@ -3,6 +3,7 @@ Here you can learn about the extension's configurations functions
 - [MythicMobs Files Recognition](#mythicmobs-files-recognition)
 - [Syntax Highlighting](#syntax-highlighting)
 - [Datasets](#datasets)
+- [Features](#features)
 
 
 ## MythicMobs Files Recognition 
