@@ -5,50 +5,49 @@ A Mechanic Dataset can look something like this
 ```json
     {
         "plugin": "MythicMobs",
-        "class": "AttributeMechanic",
-        "extends": "SkillMechanic",
+        "class": "GlowEffect",
+        "extends": "AuraMechanic",
         "implements": [
-            "ITargetedEntitySkill",
-            "INoTargetSkill"
+            "ITargetedEntitySkill"
         ],
         "name": [
-            "attribute",
-            "setAttribute"
+            "effect:glow",
+            "glow",
+            "e:glow"
         ],
-        "description": "Sets the base value of the targeted entity's [attribute][]",
-        "link": "https://git.lumine.io/mythiccraft/MythicMobs/-/wikis/Skills/Mechanics/Attribute",
+        "description": "Makes the target entity glow (like with the Glowing potion effect).  \nThis mechanic is also an [aura].\n\n> **[Glow API](https://www.spigotmc.org/resources/api-glowapi-1-9-1-10.19422/)** is required for minecraft version 1.16.\n\n> Please note that this mechanic is not actually giving the *glowing* effect in any form: it will just *look* like it. If you want to check against the presence of this mechanic, you must check against the presence of the applied aura (an [hasaura](/skills/conditions/hasaura) condition con do the trick, for instance)",
+        "link": "https://git.lumine.io/mythiccraft/MythicMobs/-/wikis/Skills/Mechanics/glow",
         "attributes": [
             {
                 "name": [
-                    "attribute",
-                    "attr"
+                    "auraname",
+                    "buffname",
+                    "debuffname"
+                ],
+                "type": "PlaceholderString",
+                "description": "The name of the aura",
+                "link": "https://git.lumine.io/mythiccraft/MythicMobs/-/wikis/Skills/Mechanics/glow",
+                "default_value": "#glowing"
+            },
+            {
+                "name": [
+                    "audience"
+                ],
+                "type": "Audience",
+                "description": "The [audience] of the glow effect",
+                "link": "https://git.lumine.io/mythiccraft/MythicMobs/-/wikis/Skills/Mechanics/glow",
+                "default_value": "nearby",
+                "enum": "Audience"
+            },
+            {
+                "name": [
+                    "color",
+                    "c"
                 ],
                 "type": "String",
-                "description": "The [attribute][] to set",
-                "link": "https://git.lumine.io/mythiccraft/MythicMobs/-/wikis/Skills/Mechanics/Attribute",
-                "default_value": "GENERIC_LUCK",
-                "enum": "SpigotAttribute"
-            },
-            {
-                "name": [
-                    "amount",
-                    "amt",
-                    "a"
-                ],
-                "type": "PlaceholderDouble",
-                "description": "The amount of the attribute",
-                "link": "https://git.lumine.io/mythiccraft/MythicMobs/-/wikis/Skills/Mechanics/Attribute",
-                "default_value": "0"
-            },
-            {
-                "name": [
-                    "duration",
-                    "dur"
-                ],
-                "type": "PlaceholderInteger",
-                "description": "The duration of the attribute",
-                "link": "https://git.lumine.io/mythiccraft/MythicMobs/-/wikis/Skills/Mechanics/Attribute",
-                "default_value": "0"
+                "description": "The [color] with which the entity will glow",
+                "link": "https://git.lumine.io/mythiccraft/MythicMobs/-/wikis/Skills/Mechanics/glow",
+                "default_value": "white"
             }
         ]
     }
