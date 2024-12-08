@@ -63,7 +63,7 @@ And then you just have to remove the entry associated with the dataset you want 
             "testtest"
         ],
         "description": "Just a test, really.",
-        "link": "https://github.com/Lxlp38/MythicScribe/wiki/Mechanic-Datasets",
+        "link": "https://github.com/Lxlp38/MythicScribe/wiki/Custom-Datasets",
         "attributes": [
             {
                 "name": [
@@ -72,7 +72,7 @@ And then you just have to remove the entry associated with the dataset you want 
                 ],
                 "type": "Integer",
                 "description": "This is a test attribute.",
-                "link": "https://github.com/Lxlp38/MythicScribe/wiki/Mechanic-Datasets",
+                "link": "https://github.com/Lxlp38/MythicScribe/wiki/Custom-Datasets",
                 "default_value": "1"
             },
             {
@@ -82,7 +82,7 @@ And then you just have to remove the entry associated with the dataset you want 
                 ],
                 "type": "String",
                 "description": "This is a test attribute. Again!",
-                "link": "https://github.com/Lxlp38/MythicScribe/wiki/Mechanic-Datasets",
+                "link": "https://github.com/Lxlp38/MythicScribe/wiki/Custom-Datasets",
                 "default_value": "test"
             }
         ]
@@ -100,7 +100,7 @@ And then you just have to remove the entry associated with the dataset you want 
             "testtest2"
         ],
         "description": "Hello there!",
-        "link": "https://github.com/Lxlp38/MythicScribe/wiki/Mechanic-Datasets",
+        "link": "https://github.com/Lxlp38/MythicScribe/wiki/Custom-Datasets",
         "attributes": [
             {
                 "name": [
@@ -109,7 +109,7 @@ And then you just have to remove the entry associated with the dataset you want 
                 ],
                 "type": "Integer",
                 "description": "This is a test attribute.",
-                "link": "https://github.com/Lxlp38/MythicScribe/wiki/Mechanic-Datasets",
+                "link": "https://github.com/Lxlp38/MythicScribe/wiki/Custom-Datasets",
                 "default_value": "1"
             }
         ]
