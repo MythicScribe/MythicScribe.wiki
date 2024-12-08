@@ -3,6 +3,7 @@ With "Mechanic Dataset" we identify datasets for mechanics, conditions, targeter
 A Mechanic Dataset can look something like this
 
 ```json
+[
     {
         "plugin": "MythicMobs",
         "class": "GlowEffect",
@@ -51,6 +52,7 @@ A Mechanic Dataset can look something like this
             }
         ]
     }
+]
 ```
 
 ## Mechanic Section
@@ -70,11 +72,12 @@ From which mechanic this one should inherit attributes. The value must be that m
 ### implements
 The interfaces the mechanic implements. Will be used to determine if a given mechanic can be used with a given targeter and so on.  
 Triggers also have a special implementation for them, as they are used to determine where a trigger can be used
-- Anywhere --> `GeneralTrigger`
-- From Mobs --> `MobTrigger`
-- From Players --> `PlayerTrigger`
-- From Items --> `ItemTrigger`
-- From Archetypes --> `ArchetypeTrigger`
+- From Mobs --> `Mob`
+- From Items --> `Item`
+- From Furnitures --> `Furniture`
+- From Custom Blocks --> `Block`
+- From Archetypes --> `Archetype`
+
 
 ### name
 The names/aliases for the mechanic
@@ -109,29 +112,7 @@ The default value of the attribute
 ### enum
 What enum holds the possible values for the attribute, if any.  
 Boolean types are automatically mapped.  
-Possible enums are:
-- `SOUND`
-- `AUDIENCE`
-- `EQUIPSLOT`
-- `PARTICLE`
-- `STATMODIFIER`
-- `PAPERATTRIBUTE`
-- `PAPERATTRIBUTEOPERATION`
-- `BARCOLOR`
-- `BARSTYLE`
-- `DAMAGECAUSE`
-- `DYE`
-- `MATERIAL`
-- `BLOCKFACE`
-- `ENDERDRAGONPHASE`
-- `DRAGONBATTLERESPAWNPHASE`
-- `POTIONEFFECTTYPE`
-- `WORLDENVIRONMENT`
-- `ENTITYTYPE`
-- `GAMEMODE`
-- `SPAWNREASON`
-- `ENCHANTMENT`
-- `ITEMFLAG`
+Possible enums values can be found [here](https://github.com/Lxlp38/MythicScribe/blob/dd9c5b47dfe9de9e1147cd1a7d783bf0516e8834/src/objectInfos.ts#L89)
 
 > You can specify the enum in any casing, as their detection is case-insensitive
 
