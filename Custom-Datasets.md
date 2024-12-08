@@ -48,6 +48,8 @@ And then you just have to remove the entry associated with the dataset you want 
 
 ## Examples
 
+As you can see below, you can insert a Metaskill in a Custom Mechanic Dataset and use it by putting `skill:MetaskillIdentifier` as a name. "skill:MetaskillIdentifier" is a valid alias of "skill{s=MetaskillIdentifier}, and as such we can use it to put the name of the metaskill not as one attribute, but as the name of the mechanic itself, enabling us to easily add it via Custom Datasets
+
 ```json
 [
     {
@@ -60,7 +62,7 @@ And then you just have to remove the entry associated with the dataset you want 
         "name": [
             "test1",
             "test2",
-            "testtest"
+            "skill:testtest"
         ],
         "description": "Just a test, really.",
         "link": "https://github.com/Lxlp38/MythicScribe/wiki/Custom-Datasets",
@@ -95,9 +97,7 @@ And then you just have to remove the entry associated with the dataset you want 
             "INoTargetSkill"
         ],
         "name": [
-            "test3",
-            "test4",
-            "testtest2"
+            "skill:hellothere"
         ],
         "description": "Hello there!",
         "link": "https://github.com/Lxlp38/MythicScribe/wiki/Custom-Datasets",
@@ -122,9 +122,7 @@ And then you just have to remove the entry associated with the dataset you want 
             "INoTargetSkill"
         ],
         "name": [
-            "test5",
-            "test6",
-            "testtest3"
+            "skill:GENERALKENOBI",
         ],
         "description": "General Kenobi!",
         "attributes": [
