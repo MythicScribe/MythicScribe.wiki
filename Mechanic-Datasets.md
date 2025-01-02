@@ -112,12 +112,18 @@ The default value of the attribute
 ### enum
 What enum holds the possible values for the attribute, if any.  
 Boolean types are automatically mapped.  
-Possible enums values can be found [here](https://github.com/Lxlp38/MythicScribe/blob/dd9c5b47dfe9de9e1147cd1a7d783bf0516e8834/src/objectInfos.ts#L89)
+Possible enums values can be found [here](https://github.com/Lxlp38/MythicScribe/blob/dd9c5b47dfe9de9e1147cd1a7d783bf0516e8834/src/objectInfos.ts#L89) or added via custom enum datasets, in which case the name of the enum will be the file name's
 
 > You can specify the enum in any casing, as their detection is case-insensitive
 
-## list
+You can also specify enums as a comma separated list of values
+
+```json
+  "enum": "ADD,REMOVE,SET"
+```
+
+### list
 Whether the attributes accepts a list of values. Defaults to false if not present.  
 
-## inheritable
+### inheritable
 Whether mechanics extending the one holding the attribute can inherit it. Defaults to true if not present.
