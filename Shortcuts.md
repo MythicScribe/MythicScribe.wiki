@@ -1,5 +1,5 @@
 ## Setvariable
-You can write a setvariable mechanic by writing a string of text following the pattern `[scope].[type].[name]=`
+You can write a setvariable mechanic by writing a string of text following the pattern `[scope].[name]=` or `[scope].[type].[name]=`
 - scope can be
   - c for caster
   - t for target
