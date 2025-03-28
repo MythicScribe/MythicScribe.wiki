@@ -154,7 +154,7 @@ Whether mechanics extending the one holding the attribute can inherit it. Defaul
   "description": "the description",
   "link": "the link. Inherits the Parent Mechanic's",
   "default_value": "The Default Value",
-  "enum": "The Enum Used. Read above for more info"
+  "enum": "The Enum Used. Read above for more info",
   "list": false,
   "inheritable": true
 }
