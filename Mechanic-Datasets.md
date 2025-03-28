@@ -91,6 +91,22 @@ Documentation link for the mechanic
 ### attributes
 The attributes for the mechanic
 
+```json
+{
+  "plugin": "Plugin",
+  "class": "Mechanic Identifier",
+  "extends": "Mechanic Identifier from which this mechanic inherits attributes and behavior",
+  "implements": [],
+  "name": [
+    "name1",
+    "name2"
+  ],
+  "description": "The description",
+  "link": "https://example.com",
+  "attributes": []
+}
+```
+
 
 ## Attributes Section
 
@@ -127,3 +143,19 @@ Whether the attributes accepts a list of values. Defaults to false if not presen
 
 ### inheritable
 Whether mechanics extending the one holding the attribute can inherit it. Defaults to true if not present.
+
+```json
+{
+  "name": [
+    "name1",
+    "name2"
+  ],
+  "type": "String",
+  "description": "the description",
+  "link": "the link. Inherits the Parent Mechanic's",
+  "default_value": "The Default Value",
+  "enum": "The Enum Used. Read above for more info"
+  "list": false,
+  "inheritable": true
+}
+```
