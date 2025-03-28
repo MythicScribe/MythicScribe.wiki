@@ -159,3 +159,18 @@ Whether mechanics extending the one holding the attribute can inherit it. Defaul
   "inheritable": true
 }
 ```
+> Full Version
+
+
+```json
+{
+  "name": [
+    "name1",
+    "name2"
+  ],
+  "type": "String",
+  "description": "the description",
+  "default_value": "The Default Value",
+}
+```
+> Simple Version
