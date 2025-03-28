@@ -170,7 +170,7 @@ Whether mechanics extending the one holding the attribute can inherit it. Defaul
   ],
   "type": "String",
   "description": "the description",
-  "default_value": "The Default Value",
+  "default_value": "The Default Value"
 }
 ```
 > Simple Version
