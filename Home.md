@@ -1,3 +1,3 @@
-Welcome to the MythicScribe wiki!
+MythicScribe's documentation is in its [README](https://github.com/MythicScribe/MythicScribe#readme) for now.
 
-In here you will learn in depth about how the various configuration options works and the implemented features of the extension
+These pages will come back, written in the repository and published with each release.
